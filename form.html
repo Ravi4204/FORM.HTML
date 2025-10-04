@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        background-color: rgb(81, 255, 0);
+    }
+
+    div {
+        background-color: rgb(222, 236, 13);
+        padding: 5px;
+        border-radius: 10px;
+        border: 2px;
+        border-color: black;
+    }
+
+    div login-form {}
+</style>
+
+<body>
+    <div class="container">
+        <div class="image-side"> </div>
+        <div class="form-side">
+            <div class="tabs">
+                <div class="tab active" id="login-tag" style="text-align: center;"><b>Login</b></div>
+                <div class="tab" id="signup-tab"><i>Sign Up</i></div>
+            </div>
+            <form id="login-from" class="active">
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit">Login</button>
+                <p class="switch-text" style="text-align: center;"><i>Don't have account</i>
+                    <span id="go-signup"><b>Sign Up</b></span></p>
+            </form>
+            <form id="signup-form">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit">Sign Up</button>
+                <p class="switch-text"><i>Already have an account?</i><span id="go-login">Login</span></p>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
